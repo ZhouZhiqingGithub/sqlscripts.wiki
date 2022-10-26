@@ -1,0 +1,1 @@
+in public repository will start upload scripts without company's private info/data. general tips or scripts.
